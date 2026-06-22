@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>첨단 신소재 탐구활동 - 상상연구소</title>
+    <style>
+        body { font-family: 'Malgun Gothic', sans-serif; background-color: #f5f7fa; margin: 0; padding: 0; display: flex; flex-direction: column; height: 100vh; }
+        header { background-color: #4a90e2; color: white; padding: 15px; text-align: center; font-size: 1.2rem; font-weight: bold; }
+        #chat-container { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+        .message { max-width: 70%; padding: 10px 15px; border-radius: 15px; font-size: 0.95rem; line-height: 1.4; }
+        .bot { background-color: white; align-self: flex-start; border: 1px solid #e1e4e8; }
+        .user { background-color: #4a90e2; color: white; align-self: flex-end; }
+        #input-container { display: flex; padding: 15px; background-color: white; border-top: 1px solid #e1e4e8; }
+        #user-input { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 5px; font-size: 1rem; }
+        #send-btn { background-color: #4a90e2; color: white; border: none; padding: 10px 20px; margin-left: 10px; border-radius: 5px; cursor: pointer; font-size: 1rem; }
+        footer { background-color: #e1e4e8; text-align: center; padding: 10px; font-size: 0.85rem; color: #666; }
+    </style>
+</head>
+<body>
+
+    <header>🔬 신소재 상상연구소 AI 연구원</header>
+    
+    <div id="chat-container">
+        <div class="message bot">안녕하세요! 미래 사회의 문제를 해결하는 '신소재 상상연구소'에 오신 것을 환영합니다. 우리 주변이나 미래 사회에서 해결하고 싶은 불편함이나 문제가 있나요?<br><br><b>💡 예시 선택지:</b> 환경 오염, 우주 탐사, 의료/질병, 안전/재난, 에너지 부족, 일상생활 속 불편함</div>
+    </div>
+
+    <div id="input-container">
+        <input type="text" id="user-input" placeholder="메시지를 입력하세요...">
+        <button id="send-btn">전송</button>
+    </div>
+
+    <footer>첨단 신소재 탐구활동</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
